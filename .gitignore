@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Data & local recordings (privacy-first: never commit audio or DBs)
+data/
+*.db
+*.db-shm
+*.db-wal
+*.opus
+*.m4a
+*.mp3
+*.flac
+*.wav
+!tests/fixtures/*.wav
+
+# Downloaded open ML models (run scripts/fetch_models.py)
+models/*.tflite
+models/*.csv
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
